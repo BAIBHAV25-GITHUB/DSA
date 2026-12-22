@@ -9,7 +9,7 @@ public:
         }
 
         int remove = distinct-k;
-        // if(remove <= 0) return 0;
+        if(remove <= 0) return 0;
 
         int cnt[17] = {0};
         for(int f:freq){
